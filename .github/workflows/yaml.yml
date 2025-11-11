@@ -17,7 +17,7 @@ jobs:
     - name: Escribir hola por la pantalla
       run:
         echo "Hola desde el runner de github action :)"
-        echo"Fecha y hora: "
+        echo "Fecha y hora: "
         date
         echo "Versión de java: "
         java -v || echo "Java no instalado"
