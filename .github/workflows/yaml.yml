@@ -4,20 +4,15 @@ on:
   push:
     branches: [main]
 
-#Los trabajos se ejecutan con:
 jobs:
-  #Nombre build pero se puede cambiar
   build:
-    #Sistema donde se ejecuta
     runs-on: ubuntu-latest
-    
-    #Pasos a seguir
+
     steps:
-      #Un paso para ejecutar script de prueba
-    - name: Escribir hola por la pantalla
-      run:
-        echo "Hola desde el runner de github action :)"
-        echo "Fecha y hora: "
-        date
-        echo "Versión de java: "
-        java -v || echo "Java no instalado"
+      - name: Escribir hola por la pantalla y mostrar información
+        run: |
+          echo "Hola desde el runner de GitHub Action :)"
+          echo "Fecha y hora:"
+          date
+          echo "Versión de Java:"
+          java -version || echo "Java no instalado"
