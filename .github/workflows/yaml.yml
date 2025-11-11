@@ -14,6 +14,6 @@ jobs:
     #Pasos a seguir
     steps:
       #Un paso para ejecutar script de prueba
-      name: Escribir hola por la pantalla
+    - name: Escribir hola por la pantalla
       run:
         echo "Hola desde el runner de github action"
