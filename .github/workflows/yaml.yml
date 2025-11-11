@@ -9,7 +9,7 @@ jobs:
   #Nombre build pero se puede cambiar
   build:
     #Sistema donde se ejecuta
-    runs-on: ubuntu-lastest
+    runs-on: ubuntu-latest
     
     #Pasos a seguir
     steps:
