@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+
+#Los trabajos se ejecutan con:
+jobs:
+  #Nombre build pero se puede cambiar
+  build:
+    #Sistema donde se ejecuta
+    runs-on: ubuntu-lastest
+    
+    #Pasos a seguir
+    steps:
+      #Un paso para ejecutar script de prueba
+      name: Escribir hola por la pantalla
+      run:
+        echo "Hola desde el runner de github action"
